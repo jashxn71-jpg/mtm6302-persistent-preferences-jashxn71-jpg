@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+h2 {
+  margin: 0 0 10px 0;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  align-items: stretch;
+}
+section {
+  flex: 2;
+  padding: 20px;
+}
+aside {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+aside h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+aside label {
+  display: block;
+  font-weight: 500;
+  margin: 15px 0 8px;
+}
+aside select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background: white;
+}
+#list div {
+  transition: all 0.3s;
+}
+.expanded div {
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+}
+.compact div {
+  padding: 5px;
+  margin: 2px 0;
+}
+.boxed div {
+  padding: 15px;
+  margin: 10px 0;
+  border: 2px solid black;
+  background: #eee;
+}
+.light {
+  background: white;
+  color: black;
+}
+.dark {
+  background: #1e1e1e;
+  color: white;
+}
+.blue {
+  background: #0d3b66;
+  color: white;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  aside {
+    order: 2;      
+    width: 100%;   
+    min-height: auto; 
+  }
+  section {
+    order: 1;
+    width: 100%;
+  }
+}
